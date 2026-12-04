@@ -3,16 +3,18 @@
 <!-- LAB 03: una sección por cada tabla de la base de datos, con TODAS sus
      columnas. El ejemplo es genérico: sustituidlo por vuestras tablas. -->
 
-## Tabla `usuario`
+## Tabla `Cliente`
 
 Guarda las personas registradas en la aplicación.
 
 | Columna | Tipo | Nulo | Clave | Restricciones | Descripción |
 | --- | --- | --- | --- | --- | --- |
-| id_usuario | INT | No | PK | AUTO_INCREMENT | Identificador único |
-| nombre | VARCHAR(100) | No | | | Nombre completo |
-| email | VARCHAR(150) | No | | UNIQUE | Correo; no puede repetirse |
-| fecha_alta | DATE | No | | DEFAULT (CURRENT_DATE) | Fecha de registro |
+| idCliente | INT | No | PK |  | Identificador único |
+| nombre | VARCHAR(50) | No | | | Nombre completo |
+| apellido | VARCHAR(150) | No | |  | El apellido del cliente |
+| Telefono | VARCHAR(20) | No | |  | Telefono del cliente |
+| Direccion | VARCHAR (100) | No | | |Direccion del cliente|
+| 
 
 ## Tabla `reserva`
 
