@@ -10,7 +10,11 @@
 | --- | --- | --- |
 | Oier Amilibia | @ikodo-GLI | Todo |
 | Iker Cepa | @Ikodr-ui |Todo|
+<<<<<<< HEAD
 | Damian Alonso Cordoba | @damiancdva | Tod  |
+=======
+| Damian Alonso Cordoba | @damiancdva |  |
+>>>>>>> 9c576f9ef3959ede5a6191557f20dea3d2c65ec0
 
 ## Índice de la documentación
 
