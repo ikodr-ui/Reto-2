@@ -1,4 +1,4 @@
-# RETO · Connect with-Grupo Uranzu
+# RETO · Connect with Us-Grupo Uranzu
 
 <!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
 
@@ -8,9 +8,9 @@
 
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
-| Oier Amilibia | @ikodo-GLI | <Programación / BBDD / Web / Coordinación> |
-| Iker Cepa | @Ikodr-ui | <...> |
-| Damian Alonso Cordoba | @damiancdva | <...> |
+| Oier Amilibia | @ikodo-GLI | Todo |
+| Iker Cepa | @Ikodr-ui |Todo|
+| Damian Alonso Cordoba | @damiancdva | Todo  |
 
 ## Índice de la documentación
 
