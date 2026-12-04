@@ -45,8 +45,8 @@ CREATE TABLE IF NOT EXISTS Paquete (
     FOREIGN KEY (idClienteCli) REFERENCES Cliente(idCliente)
 );
 CREATE TABLE IF NOT EXISTS Conducir (
-    DNI VARCHAR (20),
-    Matricula VARCHAR (20),
+    DNI VARCHAR (9),
+    Matricula VARCHAR (11),
     PRIMARY KEY (DNI, Matricula),
     FOREIGN KEY (DNI) REFERENCES Camionero(DNI),
     FOREIGN KEY (Matricula) REFERENCES Camion(Matricula)
