@@ -4,8 +4,17 @@
      Añadid el diagrama exportado como modelo-er.png en esta carpeta. -->
 
 - [Diagrama E-R](modelo-er.png)
+
 - [Modelo relacional](modelo-relacional.md)
+   CLIENTE (idCliente PK, direccion, nombre, telefono, apellidos)
+   PAQUETE (codPaquete PK, tipo, volumen, peso, valor, matricula FK, idCliente FK)
+   CAMION (matricula PK, marca, capacidadCarga, modelo, codviaje FK)
+   VIAJE (codViaje PK, fechaHora, distancia, origen, destino, duracion, matricula FK)
+   CAMIONERO (numLicencia PK, DNI, nombre, apellidos)
+   CONDUCIR (numLicencia PK/FK, matricula PK/FK)
+
 - [Diccionario de datos](diccionario-datos.md)
+
 - [Scripts SQL](../../bbdd/sql/)
 
 ## Cómo reconstruir la base de datos
