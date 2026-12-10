@@ -29,14 +29,14 @@ CREATE TABLE IF NOT EXISTS Viajes (
 );
 
 CREATE TABLE IF NOT EXISTS Camionero (
-    DNI VARCHAR (20) PRIMARY KEY,
+    DNI VARCHAR (9) PRIMARY KEY,
     NumLicencia VARCHAR (50),
     Nombre VARCHAR (50),
     Apellido VARCHAR (50)
 );
 
 CREATE TABLE IF NOT EXISTS Camion (
-    Matricula VARCHAR (20) PRIMARY KEY,
+    Matricula VARCHAR (11) PRIMARY KEY,
     Modelo VARCHAR (50),
     Marca VARCHAR (50),
     CapacidadCarga DECIMAL (10,2),
@@ -60,7 +60,7 @@ CREATE TABLE IF NOT EXISTS Paquete (
 
 
 CREATE TABLE IF NOT EXISTS Conducir (
-    DNI VARCHAR (20),
+    DNI VARCHAR (9),
     Matricula VARCHAR (20),
     PRIMARY KEY (DNI, Matricula),
     FOREIGN KEY (DNI) REFERENCES Camionero(DNI),
