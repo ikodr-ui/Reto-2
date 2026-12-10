@@ -4,15 +4,24 @@
      foránea con FK → TABLA.columna. El ejemplo es genérico: sustituidlo. -->
 
 ```text
-USUARIO (id_usuario PK, nombre, email UNIQUE, fecha_alta)
-RESERVA (id_reserva PK, fecha, id_usuario FK → USUARIO.id_usuario)
+Cliente (idCliente PK, Nombre, Apellido, Telefono, Dirección, DNI, NIF)
+
+Paquete (CodPaquete PK, Valor, Tipo, Volumen, Peso, Matrícula, idCliente FK, idClienteCli FK)
+
+Camión (Matrícula PK, Modelo AK, Marca, Capacidad de Carga, CodViaje FK)
+
+Viajes (CodViaje PK, Fecha y hora AK, Distancia, Origen, Destino, Duración)
+
+Conducir (DNI FK, Matrícula FK)
+
+Camionero (DNI PK, NumLicencia AK, Nombre, Apellido)
 ```
 
 ## Relaciones
 
 | Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
 | --- | --- | --- | --- |
-| USUARIO – RESERVA | 1:N | Un usuario hace 0 o muchas reservas; cada reserva pertenece a un solo usuario | `ON DELETE RESTRICT`: no se puede borrar un usuario con reservas |
+| CLIENTE-PAQUETE | 1:N | Un usuario hace 0 o muchas reservas; cada reserva pertenece a un solo usuario | `ON DELETE RESTRICT`: no se puede borrar un usuario con reservas |
 | <...> | <...> | <...> | <...> |
 
 ## Transformación desde el modelo E-R
