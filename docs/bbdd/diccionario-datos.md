@@ -61,3 +61,10 @@ El recorrido que se hace por cada viaje
 | Matricula | VARCHAR 20 | No | FK->Camion(Matricula) | | Para saber en que camion debe de ir |
 | idCliente | INT | No | FK->Cliente(idCliente) | | Para saber en de que cliente es el paquete |
 | idClienteCli | INT | No | FK->Cliente(idCliente) | | Para saber en de que cliente es el paquete |
+
+## Tabla `Conducir`
+
+| Columna | Tipo | Nulo | Clave | Restricciones | Descripción |
+| --- | --- | --- | --- | --- | --- |
+| DNI | VARCHAR 9 | NO | PK / FK-> Camionero(DNI)| | El DNI del camionero que conduce el camion |
+| Matricula | VARCHAR 20 | No | PK / FK-> Camion(matricula) | | Es la matricula del camion que se conduce|
