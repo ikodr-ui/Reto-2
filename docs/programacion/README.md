@@ -5,8 +5,7 @@
 ## Clases principales
 
 | Clase | Paquete | Responsabilidad |
-| --- | --- | --- |
-| <UsuarioService> | <com.reto.servicio> | <Alta, búsqueda y baja de usuarios> |
+| <GrupoUranzuV2> | <GrupoUranzuV2> | <Alta, búsqueda y baja de usuarios> |
 | <...> | <...> | <...> |
 
 ## Cómo generar el Javadoc

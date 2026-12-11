@@ -1,8 +1,5 @@
 # Documentación de la base de datos
 
-<!-- LAB 03: sustituid lo que está entre < > y borrad estos comentarios.
-     Añadid el diagrama exportado como modelo-er.png en esta carpeta. -->
-
 - [Diagrama E-R](DiagramaE-R.png)
 
 - [Modelo relacional](modelo-relacional.md)
