@@ -19,10 +19,12 @@ Camionero (DNI PK, NumLicencia AK, Nombre, Apellido)
 
 ## Relaciones
 
-| Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
-| --- | --- | --- | --- |
-| CLIENTE-PAQUETE | 1:N | Un usuario hace 0 o muchas reservas; cada reserva pertenece a un solo usuario | `ON DELETE RESTRICT`: no se puede borrar un usuario con reservas |
-| <...> | <...> | <...> | <...> |
+| Relación | Cardinalidad | Lectura en los dos sentidos |
+| --- | --- | --- |
+| CLIENTE-PAQUETE | 1:N | Puede enviar o recibir muchos paquetes pero un paquete solo puede ser enviado o recibido por un solo cliente.  | 
+| PAQUETE-CAMIÓN | 1:1 | Un paquete solo puede ser transportado en un camión.| 
+| CAMIÓN-CAMIONERO | N:M | Puede ser conducido por más de u camionero y un camionero puede conducir más de un camión. | 
+| CAMIÓN-VIAJES | Un camión solo p | <...> | 
 
 ## Transformación desde el modelo E-R
 
