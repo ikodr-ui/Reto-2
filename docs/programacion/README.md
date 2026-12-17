@@ -5,7 +5,7 @@
 ## Clases principales
 
 | Clase | Paquete | Responsabilidad |
-| GrupoUranzuV2 | GrupoUranzuV2 | <Alta, búsqueda y baja de usuarios> |
+| GrupoUranzuV2 | GrupoUranzuV2 | Menu de la pagina web que puede usar el usuario sin problemas. |
 | <...> | <...> | <...> |
 
 ## Cómo generar el Javadoc
