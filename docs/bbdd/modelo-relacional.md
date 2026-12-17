@@ -21,10 +21,10 @@ Camionero (DNI PK, NumLicencia AK, Nombre, Apellido)
 
 | Relación | Cardinalidad | Lectura en los dos sentidos |
 | --- | --- | --- |
-| CLIENTE-PAQUETE | 1:N | Puede enviar o recibir muchos paquetes pero un paquete solo puede ser enviado o recibido por un solo cliente.  | 
-| PAQUETE-CAMIÓN | 1:1 | Un paquete solo puede ser transportado en un camión.| 
+| PAQUETE-CLIENTE | 1:N | Puede enviar o recibir muchos paquetes pero un paquete solo puede ser enviado o recibido por un solo cliente.  | 
+| CAMIÓN-PAQUETE | 1:1 | Un paquete solo puede ser transportado en un camión.| 
 | CAMIÓN-CAMIONERO | N:M | Puede ser conducido por más de u camionero y un camionero puede conducir más de un camión. | 
-| CAMIÓN-VIAJES | Un camión solo p | <...> | 
+| VIAJES-CAMIÓN | 1-N | Un camión solo puede hacer un viaje pero un viaje puede hacerlo más de un camión| 
 
 ## Transformación desde el modelo E-R
 
